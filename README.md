@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<h2><b>SATHURJAN VIJITHAKUMARASENA</b></h2>
+<h2><b>VIJITHAKUMARASENA SATHURJAN</b></h2>
 <p>
   <b>Software Engineering Undergraduate</b> &nbsp;•&nbsp; 
   <b>University of Moratuwa | Sri Lanka</b>
@@ -169,7 +169,7 @@ My technical approach centers on writing clean, modular code and designing robus
       <img src="assets/projects/project-03.png" width="100%" alt="CRMS Lifecycle Platform" style="border-radius: 6px;" />
     </a>
     <br/><br/>
-    <h4>🔄 CRMS — Change Request & Lifecycle Management</h4>
+    <h4>🔄 CRMS — Change Request Management System</h4>
     <p>
       <sub>Full-lifecycle enterprise change management platform engineered for structured engineering workflows. Implements multi-tier role-based access control (Client, Company, Admin), Kanban sprint pipelines, PRD management, and immutable audit logs.</sub>
     </p>
@@ -229,7 +229,7 @@ My technical approach centers on writing clean, modular code and designing robus
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sathurjanv23&bg_color=080711&color=a855f7&line=c084fc&point=e9d5ff&area=true&area_color=7c3aed&hide_border=true&custom_title=Engineering%20Contribution%20Matrix" alt="Contribution Activity Matrix" />
+<img width="95%" src="https://ghchart.rshah.org/7c3aed/Sathurjanv23" alt="Contribution Activity Matrix" />
 
 </div>
 
